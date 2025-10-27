@@ -1,0 +1,113 @@
+.card {
+    color: rgba(255, 255, 255, 0.694);
+}
+
+p {
+    font-size: 18px;
+}
+
+#cont-historial {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+h1 {
+    color: white;
+
+}
+
+.puntos span {
+    animation: puntos 1s infinite;
+}
+
+.puntos span:nth-child(1) {
+    animation-delay: .1s;
+}
+
+.puntos span:nth-child(2) {
+    animation-delay: .2s;
+}
+
+.puntos span:nth-child(3) {
+    animation-delay: .3s;
+}
+
+@keyframes puntos {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+
+.morado {
+    background-color: rgba(61, 20, 83, 0.772);
+    box-shadow: 0 0 10px 0.2px rgba(166, 0, 255, 0.772);
+}
+
+.azul {
+    background-color: rgba(27, 17, 83, 0.436);
+    box-shadow: 0 0 10px 0.2px rgb(30, 3, 181);
+}
+
+.btn {
+    color: white;
+    transition: .3s ease-in-out;
+}
+
+.btn:hover {
+    color: white;
+}
+
+.btn:disabled {
+    color: rgb(255, 255, 255);
+}
+
+
+#btn1 {
+    background-color: rgba(61, 20, 83, 0.772);
+    box-shadow: 0 0 10px 0.2px rgba(166, 0, 255, 0.772);
+}
+
+#btn1:hover {
+    background-color: rgba(89, 8, 133, 0.772);
+}
+
+
+#btn2 {
+    background-color: rgb(27, 17, 83);
+    box-shadow: 0 0 10px 0.2px rgb(30, 3, 181);
+}
+
+#btn2:hover {
+    background-color: rgb(27, 7, 142);
+}
+
+
+#btn-borrar {
+    background-color: rgba(113, 22, 22, 0.694);
+    box-shadow: 0 0 10px 0.2px rgba(251, 0, 0, 0.797);
+}
+
+#btn-borrar:hover {
+    background-color: rgba(170, 30, 30, 0.861);
+}
+
+
+#btn-pdf {
+    background-color: rgba(26, 91, 48, 0.824);
+    box-shadow: 0 0 10px 0.2px rgba(14, 225, 85, 0.824);
+}
+
+#btn-pdf:hover {
+    background-color: rgba(17, 141, 58, 0.824);
+}
